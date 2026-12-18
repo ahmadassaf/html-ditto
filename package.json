@@ -1,7 +1,7 @@
 {
   "name": "html-ditto",
   "version": "1.0.2",
-  "description": "HTML to JSON shape-shifter 👻",
+  "description": "Deprecated: use json-ditto/html (json-ditto 2.0). HTML to JSON shape-shifter 👻",
   "main": "ditto/index.js",
   "scripts": {
     "test": "mocha test/index.js",
@@ -11,7 +11,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com:BeameryHQ/html-ditto.git"
+    "url": "git+https://github.com/ahmadassaf/html-ditto.git"
   },
   "license": "ISC",
   "dependencies": {
